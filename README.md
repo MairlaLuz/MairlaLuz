@@ -2,18 +2,38 @@
 
 **`Estudante de Ciência da Computação | Desenvolvedora em formação`**
 
-Me chamo Maírla Santos, sou técnica em Informática para Internet pelo IEMA Pleno Gonçalves Dias e atualmente curso Ciência da Computação na Estácio, onde estou no 3º período.
+Olá! Me chamo Maírla Santos, sou técnica em Informática para Internet pelo IEMA Pleno Gonçalves Dias e atualmente curso Ciência da Computação na Estácio.
 
-Tenho interesse na área de desenvolvimento de software, especialmente no desenvolvimento Full Stack. Gosto de aprender novas tecnologias, desenvolver projetos práticos e transformar conhecimentos em soluções. Estou constantemente aprimorando minhas habilidades por meio de cursos, estudos independentes e experiências acadêmicas.
+Tenho interesse em desenvolvimento de software, especialmente na área Full Stack. Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e desenvolver projetos que contribuam para minha evolução na programação.
+
+<p align="left">
+    <a href="https://github.com/SEU_USUARIO">
+        <img 
+            alt="Seguidores" 
+            title="Me siga no GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/followers/SEU_USUARIO?color=BB9AF7&labelColor=24283B&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+        />
+    </a>
+    <a href="https://github.com/SEU_USUARIO?tab=repositories&sort=stargazers">
+        <img 
+            alt="Estrelas" 
+            title="Total de estrelas GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/stars/SEU_USUARIO?color=7AA2F7&style=for-the-badge&labelColor=24283B&logo=star&label=Estrelas"
+        />
+    </a>
+    
+    <!-- Instagram: adicionar futuramente -->
+    <!-- YouTube: adicionar futuramente -->
+</p>
 
 ---
 
-### 🚀 Linguagens e Tecnologias
+### 🤖 Linguagens e Tecnologias
 
 <img 
     align="left" 
-    alt="C"
-    title="C" 
+    alt="C" 
+    title="C"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" 
@@ -82,123 +102,83 @@ Tenho interesse na área de desenvolvimento de software, especialmente no desenv
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" 
 />
-<img 
-    align="left" 
-    alt="Arduino" 
-    title="Arduino"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Trello" 
-    title="Trello"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-plain.svg" 
-/>
 
 <br/>
 <br/>
-
----
-
-### 🎓 Formação Acadêmica
-
-- **Ciência da Computação** — Estácio (em andamento).
-- **Técnico em Informática para Internet** — IEMA Pleno Gonçalves Dias (2022–2024).
-
----
-
-### 🛠️ Projetos e Experiências
-
-- **Sistema de Irrigação Automatizada:** desenvolvimento de um projeto utilizando Arduino para automatizar um sistema de irrigação.
-- **Monitoramento de Temperatura e Umidade:** projeto utilizando PIC18F4550, sensor DHT22, display LCD 16x2 e sistema de acionamento de bomba.
-- **Capacitec IA:** experiência de desenvolvimento em equipe, utilizando ferramentas como Trello e Postman.
-- **Projetos acadêmicos:** atividades práticas envolvendo lógica de programação, desenvolvimento de software e tecnologia.
-
----
-
-### 📚 Cursos e Aprendizado
-
-- Cursos de programação e tecnologia pela Alura.
-- Formação e conteúdos da Oracle.
-- Estudos independentes em desenvolvimento Full Stack.
-- Aprimoramento contínuo em lógica de programação e desenvolvimento de software.
 
 ---
 
 ### 📊 Estatísticas
 
-<p>
+<p align="center">
   <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
+    height="180em" 
     src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
   />
-
   <img 
-    align="left" 
-    alt="Tecnologias mais utilizadas" 
-    height="200" 
+    height="180em" 
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8&locale=pt-br" 
   />
 </p>
 
-<br clear="left"/>
+---
+
+### 🐍 Minhas contribuições
+
+<p align="center">
+  <img 
+    src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake.svg"
+    alt="Animação das contribuições"
+  />
+</p>
 
 ---
 
-### 🌐 Onde me encontrar
+### 🌷 Onde me encontrar
 
 <p align="left">
     <a href="https://github.com/SEU_USUARIO">
         <img 
             alt="GitHub" 
-            title="Meu GitHub" 
-            src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
+            title="GitHub" 
+            src="https://img.shields.io/badge/GitHub-24283B?style=for-the-badge&logo=github&logoColor=BB9AF7"
         />
     </a>
 
-    <!-- Instagram: adicione seu link quando quiser -->
+    <!-- Instagram -->
     <!--
     <a href="SEU_INSTAGRAM">
         <img 
             alt="Instagram" 
-            title="Meu Instagram" 
-            src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
+            title="Instagram" 
+            src="https://img.shields.io/badge/Instagram-24283B?style=for-the-badge&logo=instagram&logoColor=BB9AF7"
         />
     </a>
     -->
 
-    <!-- LinkedIn: adicione seu link quando quiser -->
+    <!-- LinkedIn -->
     <!--
     <a href="SEU_LINKEDIN">
         <img 
             alt="LinkedIn" 
-            title="Meu LinkedIn" 
-            src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+            title="LinkedIn" 
+            src="https://img.shields.io/badge/LinkedIn-24283B?style=for-the-badge&logo=linkedin&logoColor=7AA2F7"
         />
     </a>
     -->
 
-    <!-- YouTube: adicione seu link quando quiser -->
+    <!-- YouTube -->
     <!--
     <a href="SEU_YOUTUBE">
         <img 
             alt="YouTube" 
-            title="Meu YouTube" 
-            src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"
+            title="YouTube" 
+            src="https://img.shields.io/badge/YouTube-24283B?style=for-the-badge&logo=youtube&logoColor=F7768E"
         />
     </a>
     -->
 </p>
 
----
-
 <p align="center">
-    💜 Sempre aprendendo, evoluindo e criando através da tecnologia!
+    <i>✨ Sempre aprendendo, evoluindo e criando através da tecnologia.</i>
 </p>
