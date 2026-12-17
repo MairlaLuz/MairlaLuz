@@ -1,83 +1,168 @@
 
-<h1 align="center">👩🏻‍💻 Maírla Luz</h1>
 
-<h3 align="center">
-  <samp>Estudante de Ciência da Computação | Desenvolvedora em formação</samp>
-</h3>
+# 👩🏻‍💻 Maírla Luz
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&pause=1000&color=D8A7E8&center=true&vCenter=true&width=600&lines=Bem-vindo(a)+ao+meu+GitHub!;Desenvolvimento+de+Software;Aprendendo+e+evoluindo+sempre+%F0%9F%92%9C" alt="Apresentação" />
+**`Estudante de Ciência da Computação | Desenvolvedora em formação`**
+
+Me chamo Maírla Luz, sou técnica em Informática para Internet pelo IEMA Pleno Gonçalves Dias e atualmente curso Ciência da Computação na Estácio.
+
+Tenho interesse em desenvolvimento de software, especialmente na área Full Stack. Gosto de aprender novas tecnologias, desenvolver projetos e aprimorar minhas habilidades na programação. Estou sempre em busca de novos conhecimentos e oportunidades para evoluir na área de tecnologia. 💜
+
+<p align="left">
+    <a href="https://github.com/MairlaLuz?tab=followers">
+        <img 
+            alt="Seguidores" 
+            title="Me siga no GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/followers/MairlaLuz?color=E0B0FF&labelColor=2D1B3D&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+        />
+    </a>
+    <a href="https://github.com/MairlaLuz?tab=repositories&sort=stargazers">
+        <img 
+            alt="Estrelas" 
+            title="Total de estrelas GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/stars/MairlaLuz?color=F4A7C5&style=for-the-badge&labelColor=2D1B3D&logo=star&label=Estrelas"
+        />
+    </a>
 </p>
 
 ---
 
-<h2>🌷 Sobre mim</h2>
+### 🤖 Linguagens e Tecnologias
+
+<img 
+    align="left" 
+    alt="C" 
+    title="C"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
+/>
+<img 
+    align="left" 
+    alt="C++" 
+    title="C++"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
+/>
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+/>
+<img 
+    align="left" 
+    alt="PHP" 
+    title="PHP"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+/>
+<img 
+    align="left" 
+    alt="HTML5" 
+    title="HTML5"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+/>
+<img 
+    align="left" 
+    alt="CSS3" 
+    title="CSS3"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+/>
+<img 
+    align="left" 
+    alt="GitHub" 
+    title="GitHub"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+/>
+
+<br/>
+<br/>
+
+---
+
+### 📊 Estatísticas
 
 <p>
-  Olá! Sou Maírla Luz, técnica em Informática para Internet pelo IEMA Pleno Gonçalves Dias e atualmente estudante de Ciência da Computação na Estácio.
+  <img 
+    align="left" 
+    alt="Estatísticas do GitHub" 
+    height="180" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats.vercel.app/api?username=MairlaLuz&show_icons=true&theme=transparent&bg_color=2D1B3D&title_color=E0B0FF&text_color=F8EAF5&icon_color=F4A7C5&include_all_commits=true&locale=pt-br&hide_border=true" 
+  />
+
+  <img 
+    align="left" 
+    alt="Linguagens mais utilizadas" 
+    height="180" 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MairlaLuz&theme=transparent&bg_color=2D1B3D&title_color=E0B0FF&text_color=F8EAF5&layout=compact&langs_count=8&hide_border=true&locale=pt-br" 
+  />
 </p>
 
-<p>
-  Tenho interesse em desenvolvimento de software, especialmente na área Full Stack. Gosto de aprender novas tecnologias, explorar diferentes possibilidades e desenvolver projetos que contribuam para minha evolução na programação.
-</p>
-
-<p>
-  Estou construindo minha trajetória na tecnologia, sempre buscando novos conhecimentos e desafios. 💜
-</p>
+<br clear="both"/>
 
 ---
 
-<h2>💻 Linguagens e tecnologias</h2>
+### 🌷 Onde me encontrar
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,php,js,html,css,git,github&theme=dark" />
+<p align="left">
+    <a href="https://github.com/MairlaLuz" target="_blank">
+        <img 
+            alt="GitHub" 
+            title="GitHub" 
+            src="https://img.shields.io/badge/GitHub-2D1B3D?style=for-the-badge&logo=github&logoColor=E0B0FF"
+        />
+    </a>
+    <a href="https://www.instagram.com/mairla_luz/" target="_blank">
+        <img 
+            alt="Instagram" 
+            title="Instagram" 
+            src="https://img.shields.io/badge/Instagram-2D1B3D?style=for-the-badge&logo=instagram&logoColor=F4A7C5"
+        />
+    </a>
+    <a href="https://www.youtube.com/@ma%C3%ADrlaluzz" target="_blank">
+        <img 
+            alt="YouTube" 
+            title="YouTube" 
+            src="https://img.shields.io/badge/YouTube-2D1B3D?style=for-the-badge&logo=youtube&logoColor=F4A7C5"
+        />
+    </a>
+    <a href="https://www.linkedin.com/in/ma%C3%ADrla-luz-8a6247314/" target="_blank">
+        <img 
+            alt="LinkedIn" 
+            title="LinkedIn" 
+            src="https://img.shields.io/badge/LinkedIn-2D1B3D?style=for-the-badge&logo=linkedin&logoColor=E0B0FF"
+        />
+    </a>
 </p>
 
----
-
-<h2>📊 Estatísticas do GitHub</h2>
-
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MairlaLuz&show_icons=true&hide_border=true&bg_color=1A1025&title_color=E0B0FF&text_color=EADCF8&icon_color=F4A7C5&include_all_commits=true&locale=pt-br" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MairlaLuz&layout=compact&hide_border=true&bg_color=1A1025&title_color=E0B0FF&text_color=EADCF8&langs_count=8&locale=pt-br" />
-</p>
-
-<p align="center">
-  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=MairlaLuz&hide_border=true&background=1A1025&ring=E0B0FF&fire=F4A7C5&currStreakLabel=E0B0FF&sideLabels=EADCF8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BBA8CC" />
-</p>
-
----
-
-<h2>🌐 Onde me encontrar</h2>
-
-<p align="center">
-  <a href="https://github.com/MairlaLuz">
-    <img src="https://img.shields.io/badge/GitHub-1A1025?style=for-the-badge&logo=github&logoColor=E0B0FF" />
-  </a>
-
-  <a href="https://www.instagram.com/mairla_luz/">
-    <img src="https://img.shields.io/badge/Instagram-1A1025?style=for-the-badge&logo=instagram&logoColor=F4A7C5" />
-  </a>
-
-  <a href="https://www.youtube.com/@ma%C3%ADrlaluzz">
-    <img src="https://img.shields.io/badge/YouTube-1A1025?style=for-the-badge&logo=youtube&logoColor=F4A7C5" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/ma%C3%ADrla-luz-8a6247314/">
-    <img src="https://img.shields.io/badge/LinkedIn-1A1025?style=for-the-badge&logo=linkedin&logoColor=E0B0FF" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" />
-</p>
-
-<h4 align="center">
-  ✨ Transformando aprendizado em código e ideias em projetos.
-</h4>
-
-<p align="center">
-  💜 Obrigada pela visita!
+    <i>✨ Sempre aprendendo, evoluindo e criando através da tecnologia.</i>
 </p>
